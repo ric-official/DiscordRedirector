@@ -15,9 +15,10 @@ jobs:
       - name: Extract contents of DiscordPopup to root
         run: |
           unzip -q DiscordPopup.zip -d temp_dir
+          rm -rf temp_dir/DiscordPopup/.github
           shopt -s dotglob
           mv temp_dir/DiscordPopup/* .
-          rm -rf temp_dir your-file.zip
+          rm -rf temp_dir DiscordPopup.zip
 
       - name: Commit and push extracted files
         run: |
