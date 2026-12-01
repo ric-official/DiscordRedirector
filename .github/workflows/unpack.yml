@@ -14,7 +14,7 @@ jobs:
 
       - name: Extract contents of DiscordPopup to root
         run: |
-          unzip -q your-file.zip -d temp_dir
+          unzip -q DiscordPopup.zip -d temp_dir
           shopt -s dotglob
           mv temp_dir/DiscordPopup/* .
           rm -rf temp_dir your-file.zip
